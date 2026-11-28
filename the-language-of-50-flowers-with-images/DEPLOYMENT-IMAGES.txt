@@ -1,0 +1,7 @@
+DEPLOYMENT
+
+1. Extract this ZIP.
+2. Upload the CONTENTS of this folder to the root of your GitHub repository (the same level as package.json).
+3. Confirm public/images/flowers contains 50 .jpg files and public/images contains hero-garden.jpg and garden-editorial.jpg.
+4. Commit and push. Vercel should automatically redeploy.
+5. No Cloudflare Tunnel or image hosting service is needed.

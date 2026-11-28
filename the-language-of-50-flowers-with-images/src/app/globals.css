@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #faf7f2;
+  --bg-linen: #f4efe6;
+  --bg-card: #fffdf9;
+  --blush: #f4dce0;
+  --dusty-rose: #c07a84;
+  --dusty-rose-deep: #9e5662;
+  --sage: #8a9b83;
+  --sage-deep: #5d7057;
+  --lavender: #b6a6c9;
+  --beige-border: #e4ddd2;
+  --forest: #1f3026;
+  --forest-muted: #46554b;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-cream);
+  color: var(--forest);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--forest);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-display {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.font-script-hand {
+  font-family: var(--font-script), cursive, Georgia, serif;
+}
+
+/* Subtle artisanal paper texture overlay */
+.paper-grain {
+  background-image: radial-gradient(
+      rgba(31, 48, 38, 0.03) 1px,
+      transparent 0
+    ),
+    radial-gradient(rgba(192, 122, 132, 0.025) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+/* Gentle breeze sway animations for interactive stems & botanical ornaments */
+@keyframes breezeSway {
+  0%,
+  100% {
+    transform: rotate(-2.2deg) translateY(0px);
+  }
+  50% {
+    transform: rotate(2.4deg) translateY(-1.5px);
+  }
+}
+
+@keyframes breezeSwaySlow {
+  0%,
+  100% {
+    transform: rotate(1.8deg) translateX(0px);
+  }
+  50% {
+    transform: rotate(-2.1deg) translateX(2px);
+  }
+}
+
+.animate-breeze {
+  transform-origin: bottom center;
+  animation: breezeSway 6.5s ease-in-out infinite;
+}
+
+.animate-breeze-slow {
+  transform-origin: bottom center;
+  animation: breezeSwaySlow 8.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-breeze,
+  .animate-breeze-slow {
+    animation: none !important;
+  }
+}
+
+/* Custom warm botanical scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4efe6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d2c6b8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b9a997;
+}
