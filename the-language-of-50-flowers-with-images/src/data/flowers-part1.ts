@@ -15,7 +15,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Passionate Devotion & Timeless Love",
     emotions: ["True Love", "Passion", "Admiration", "Gratitude"],
     featured: true,
-    imageUrl: "/images/flowers/rose.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/rose,flower?lock=6896",
     imageAlt: "Close-up of a deep velvet crimson rose in full bloom",
     accentColor: "#C07A84",
     shortDescription:
@@ -98,7 +98,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Deep & Uncomplicated Declaration of Love",
     emotions: ["True Love", "New Beginnings", "Hope", "Passion"],
     featured: false,
-    imageUrl: "/images/flowers/tulip.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/tulip,flower?lock=8164",
     imageAlt: "Delicate pink tulips kissed by morning raindrops",
     accentColor: "#D68D98",
     shortDescription:
@@ -181,7 +181,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Loyal Adoration & Radiant Devotion",
     emotions: ["Loyalty", "Admiration", "Friendship", "Hope"],
     featured: false,
-    imageUrl: "/images/flowers/sunflower.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/sunflower,flower?lock=14266",
     imageAlt: "Bright golden sunflower glowing in natural summer sunlight",
     accentColor: "#D4A14B",
     shortDescription:
@@ -264,7 +264,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Pure Devotion, Majesty & Harmonious Union",
     emotions: ["True Love", "Innocence", "Peace", "Admiration"],
     featured: false,
-    imageUrl: "/images/flowers/lily.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/lily,flower?lock=6937",
     imageAlt: "Pure white trumpet-shaped lilies framed by deep green foliage",
     accentColor: "#9DAE97",
     shortDescription:
@@ -346,7 +346,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Rare Beauty, Refinement & Treasured Devotion",
     emotions: ["Admiration", "True Love", "Passion", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/orchid.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/orchid,flower?lock=9386",
     imageAlt: "Pure white and golden Phalaenopsis moth orchid macro close-up",
     accentColor: "#B6A6C9",
     shortDescription:
@@ -428,7 +428,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Innocent Affection, Sincerity & True Heart",
     emotions: ["Innocence", "Friendship", "New Beginnings", "True Love"],
     featured: false,
-    imageUrl: "/images/flowers/daisy.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/daisy,flower?lock=8184",
     imageAlt: "Sunlit white daisies with golden centers blooming in a meadow",
     accentColor: "#9EA98A",
     shortDescription:
@@ -510,7 +510,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Serene Devotion, Calm & Quiet Grace",
     emotions: ["Peace", "Loyalty", "Admiration", "Longing"],
     featured: true,
-    imageUrl: "/images/flowers/lavender.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/lavender,flower?lock=12436",
     imageAlt: "Purple English lavender spikes swaying in sunlit countryside",
     accentColor: "#9B89B3",
     shortDescription:
@@ -593,7 +593,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Romance, Honor & Happy Marriage",
     emotions: ["True Love", "Admiration", "Passion", "Gratitude"],
     featured: true,
-    imageUrl: "/images/flowers/peony.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/peony,flower?lock=8202",
     imageAlt: "Lush blush pink peony blossoms in soft romantic garden light",
     accentColor: "#E0A8B2",
     shortDescription:
@@ -675,7 +675,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Fleeting Beauty, Renewal & Precious Present",
     emotions: ["New Beginnings", "Hope", "Innocence", "Peace"],
     featured: true,
-    imageUrl: "/images/flowers/cherry-blossom.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/cherry-blossom,flower?lock=23958",
     imageAlt: "Soft shell-pink cherry blossoms clustered along spring branches",
     accentColor: "#E8B7C2",
     shortDescription:
@@ -757,7 +757,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Sensual Grace, Sweet Devotion & Moonlit Affection",
     emotions: ["Passion", "True Love", "Peace", "Admiration"],
     featured: false,
-    imageUrl: "/images/flowers/jasmine.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/jasmine,flower?lock=10881",
     imageAlt: "Pure white starry jasmine blossoms glistening against green leaves",
     accentColor: "#B7C1A8",
     shortDescription:
@@ -839,7 +839,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Spiritual Purity, Rebirth & Unbroken Serenity",
     emotions: ["Peace", "Hope", "New Beginnings", "Admiration"],
     featured: false,
-    imageUrl: "/images/flowers/lotus.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/lotus,flower?lock=8231",
     imageAlt: "Radiant pink sacred lotus rising above broad green pond leaves",
     accentColor: "#D898A6",
     shortDescription:
@@ -921,7 +921,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Delicate Radiance, Warmth & Joyful Allure",
     emotions: ["Passion", "Admiration", "Friendship", "New Beginnings"],
     featured: false,
-    imageUrl: "/images/flowers/hibiscus.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/hibiscus,flower?lock=12543",
     imageAlt: "Soft blush-pink tropical hibiscus blossom showing delicate stamen column",
     accentColor: "#DF8E9B",
     shortDescription:
@@ -1003,7 +1003,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Dignity, Nobility & Steadfast Endurance",
     emotions: ["Admiration", "Loyalty", "New Beginnings", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/magnolia.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/magnolia,flower?lock=12373",
     imageAlt: "Porcelain pink and white magnolia goblets blooming on a spring branch",
     accentColor: "#CFA2AD",
     shortDescription:
@@ -1085,7 +1085,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Sacred Remembrance, Guiding Warmth & Solar Vitality",
     emotions: ["Remembrance", "Passion", "Gratitude", "Hope"],
     featured: false,
-    imageUrl: "/images/flowers/marigold.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/marigold,flower?lock=12409",
     imageAlt: "Vibrant ruffled orange marigold blossom glowing in warm sunlight",
     accentColor: "#D68240",
     shortDescription:
@@ -1167,7 +1167,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Undying Gratitude, Devoted Affection & Fascination",
     emotions: ["Gratitude", "True Love", "Admiration", "Remembrance"],
     featured: false,
-    imageUrl: "/images/flowers/carnation.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/carnation,flower?lock=14175",
     imageAlt: "Ruffled dusty pink carnations blooming with silvery-green foliage",
     accentColor: "#D48899",
     shortDescription:
@@ -1249,7 +1249,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Heartfelt Gratitude, Understanding & Deep Emotion",
     emotions: ["Gratitude", "Longing", "Peace", "Admiration"],
     featured: false,
-    imageUrl: "/images/flowers/hydrangea.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/hydrangea,flower?lock=13955",
     imageAlt: "Cluster of dreamy periwinkle blue and soft pink hydrangea blooms",
     accentColor: "#9BA9C9",
     shortDescription:
@@ -1331,7 +1331,7 @@ export const FLOWERS_PART_1: FlowerSeedRecord[] = [
     primaryMeaning: "Rebirth, Unfailing Hope & New Beginnings",
     emotions: ["New Beginnings", "Hope", "Friendship", "Gratitude"],
     featured: false,
-    imageUrl: "/images/flowers/daffodil.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/daffodil,flower?lock=12369",
     imageAlt: "Bright yellow trumpet daffodils blooming across a fresh spring lawn",
     accentColor: "#DFB84D",
     shortDescription:

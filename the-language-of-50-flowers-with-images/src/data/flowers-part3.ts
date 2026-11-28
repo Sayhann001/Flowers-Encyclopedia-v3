@@ -15,7 +15,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Devotion, Poetic Longing & Enduring Welcome",
     emotions: ["Longing", "Loyalty", "Peace", "True Love"],
     featured: false,
-    imageUrl: "/images/flowers/wisteria.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/wisteria,flower?lock=12445",
     imageAlt: "Cascading lilac-purple wisteria blossoms hanging in sunlit spring clusters",
     accentColor: "#9D88BE",
     shortDescription:
@@ -97,7 +97,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Warm Welcome, Grace & Sun-Kissed Devotion",
     emotions: ["New Beginnings", "Friendship", "Passion", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/plumeria.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/plumeria,flower?lock=12422",
     imageAlt: "Blush pink and golden-hearted plumeria frangipani petals glowing outdoors",
     accentColor: "#E49BA0",
     shortDescription:
@@ -179,7 +179,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Magnificence, Joyful Freedom & Adventurous Love",
     emotions: ["Passion", "Admiration", "Hope", "New Beginnings"],
     featured: false,
-    imageUrl: "/images/flowers/bird-of-paradise.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/bird-of-paradise,flower?lock=27721",
     imageAlt: "Sculptural orange and cobalt-blue Bird of Paradise bloom poised in flight",
     accentColor: "#D97F46",
     shortDescription:
@@ -261,7 +261,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Courage, Transformation & Steadfast Resilience",
     emotions: ["Hope", "Loyalty", "Admiration", "New Beginnings"],
     featured: false,
-    imageUrl: "/images/flowers/protea.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/protea,flower?lock=9433",
     imageAlt: "Regal pink and silvery-velvet King Protea flower crown",
     accentColor: "#CA8692",
     shortDescription:
@@ -343,7 +343,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Sculptural Elegance, Pure Fidelity & Quiet Rebirth",
     emotions: ["Admiration", "True Love", "New Beginnings", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/calla-lily.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/calla-lily,flower?lock=15587",
     imageAlt: "Minimalist creamy white calla lily funnel wrapped gracefully around golden spadix",
     accentColor: "#C5BEB1",
     shortDescription:
@@ -425,7 +425,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Enchanted Faith, Patience & Starlight Affection",
     emotions: ["Loyalty", "Hope", "Admiration", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/aster.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/aster,flower?lock=8159",
     imageAlt: "Violet star-petaled autumn aster blossoms with bright golden centers",
     accentColor: "#9A7DB8",
     shortDescription:
@@ -507,7 +507,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Peaceful Harmony, Joyful Order & Gentle Serenity",
     emotions: ["Peace", "Innocence", "Friendship", "Gratitude"],
     featured: false,
-    imageUrl: "/images/flowers/cosmos.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/cosmos,flower?lock=9556",
     imageAlt: "Delicate pink cosmos flower dancing effortlessly on feathery stems",
     accentColor: "#E19AAF",
     shortDescription:
@@ -589,7 +589,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Tender Vulnerability, Unconditional Love & Deep Compassion",
     emotions: ["Longing", "True Love", "Passion", "Remembrance"],
     featured: false,
-    imageUrl: "/images/flowers/bleeding-heart.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/bleeding-heart,flower?lock=23372",
     imageAlt: "Row of delicate pink heart-shaped bleeding heart flowers hanging from arched stems",
     accentColor: "#DF8196",
     shortDescription:
@@ -671,7 +671,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Open Heart, Noble Ardor & Boundless Dignity",
     emotions: ["Hope", "Admiration", "Loyalty", "New Beginnings"],
     featured: false,
-    imageUrl: "/images/flowers/delphinium.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/delphinium,flower?lock=15982",
     imageAlt: "Tall spire of vibrant cobalt and violet delphinium florets blooming vertically",
     accentColor: "#6B86C4",
     shortDescription:
@@ -753,7 +753,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Magnetic Passion, Twilight Allure & Joyous Delight",
     emotions: ["Passion", "Longing", "True Love", "Admiration"],
     featured: false,
-    imageUrl: "/images/flowers/tuberose.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/tuberose,flower?lock=12504",
     imageAlt: "Waxy moonlight-white tuberose blossoms lined along a tall twilight spike",
     accentColor: "#C8C2B4",
     shortDescription:
@@ -835,7 +835,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Devoted Courage, Noble Fidelity & Alpine Purity",
     emotions: ["Loyalty", "True Love", "Admiration", "Hope"],
     featured: false,
-    imageUrl: "/images/flowers/edelweiss.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/edelweiss,flower?lock=14233",
     imageAlt: "Velvety silvery-white star-shaped Alpine edelweiss flower in mountain meadow",
     accentColor: "#B8B5AA",
     shortDescription:
@@ -917,7 +917,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Winter Goodwill, Cheer & Warm Sanctuary",
     emotions: ["Hope", "Gratitude", "Peace", "Friendship"],
     featured: false,
-    imageUrl: "/images/flowers/poinsettia.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/poinsettia,flower?lock=15930",
     imageAlt: "Lush crimson poinsettia winter bracts surrounding golden central florets",
     accentColor: "#BA444A",
     shortDescription:
@@ -999,7 +999,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Gentle Consolation, Pure Hope & Dawn After Winter",
     emotions: ["Hope", "New Beginnings", "Peace", "Innocence"],
     featured: false,
-    imageUrl: "/images/flowers/snowdrop.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/snowdrop,flower?lock=12608",
     imageAlt: "Delicate nodding white snowdrop bells glistening with dew in early thaw",
     accentColor: "#BAC7B6",
     shortDescription:
@@ -1081,7 +1081,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Rare Wonder, Elusive Dream & Sacred Mystery",
     emotions: ["Admiration", "Longing", "Hope", "Peace"],
     featured: true,
-    imageUrl: "/images/flowers/blue-poppy.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/blue-poppy,flower?lock=15862",
     imageAlt: "Luminous sky-blue Himalayan blue poppy petals framing golden stamens",
     accentColor: "#6396BE",
     shortDescription:
@@ -1163,7 +1163,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Airy Joy, Luminous Grace & Effortless Enchantment",
     emotions: ["New Beginnings", "Admiration", "True Love", "Friendship"],
     featured: false,
-    imageUrl: "/images/flowers/ranunculus-butterfly.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/ranunculus-butterfly,flower?lock=39549",
     imageAlt: "Translucent apricot-blush Butterfly Ranunculus petals glowing with glossy sheen",
     accentColor: "#E8A790",
     shortDescription:
@@ -1245,7 +1245,7 @@ export const FLOWERS_PART_3: FlowerSeedRecord[] = [
     primaryMeaning: "Unfading Devotion, Longevity & Everlasting Affection",
     emotions: ["Loyalty", "True Love", "Remembrance", "Hope"],
     featured: false,
-    imageUrl: "/images/flowers/globe-amaranth.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/globe-amaranth,flower?lock=23535",
     imageAlt: "Vibrant clover-like magenta purple globe amaranth blooms against green leaves",
     accentColor: "#AA6E9C",
     shortDescription:

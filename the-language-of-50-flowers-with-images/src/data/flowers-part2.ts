@@ -15,7 +15,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Secret Admiration, Sweet Devotion & Pure Elegance",
     emotions: ["Admiration", "True Love", "Peace", "Innocence"],
     featured: false,
-    imageUrl: "/images/flowers/gardenia.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/gardenia,flower?lock=12322",
     imageAlt: "Velvety ivory white gardenia blossom nestled among glossy dark leaves",
     accentColor: "#B7C2AC",
     shortDescription:
@@ -97,7 +97,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Deep Longing, Steadfast Devotion & Timeless Grace",
     emotions: ["Longing", "Admiration", "Loyalty", "True Love"],
     featured: false,
-    imageUrl: "/images/flowers/camellia.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/camellia,flower?lock=12330",
     imageAlt: "Symmetrical pink winter camellia blossom surrounded by glossy leaves",
     accentColor: "#D6899A",
     shortDescription:
@@ -179,7 +179,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Wisdom, Cherished Faith & Rainbow Promise",
     emotions: ["Loyalty", "Hope", "Admiration", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/iris.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/iris,flower?lock=6919",
     imageAlt: "Sculptural violet bearded iris unfurling velvety petals in spring",
     accentColor: "#8C7BA6",
     shortDescription:
@@ -261,7 +261,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Faithful Remembrance & True Undying Love",
     emotions: ["Remembrance", "Loyalty", "True Love", "Longing"],
     featured: true,
-    imageUrl: "/images/flowers/forget-me-not.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/forget-me-not,flower?lock=20977",
     imageAlt: "Cluster of tiny sky-blue forget-me-not blossoms with bright golden eyes",
     accentColor: "#7EA3C4",
     shortDescription:
@@ -343,7 +343,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Humility, Constancy & Enchanted Woodland Peace",
     emotions: ["Loyalty", "Peace", "Innocence", "Gratitude"],
     featured: false,
-    imageUrl: "/images/flowers/bluebell.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/bluebell,flower?lock=12392",
     imageAlt: "Carpets of nodding violet-blue woodland bluebells beneath spring canopy",
     accentColor: "#7588B8",
     shortDescription:
@@ -425,7 +425,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Sacred Remembrance, Consolation & Peaceful Sleep",
     emotions: ["Remembrance", "Peace", "Longing", "Passion"],
     featured: false,
-    imageUrl: "/images/flowers/poppy.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/poppy,flower?lock=8233",
     imageAlt: "Silky crimson red corn poppy glowing in a breezy green summer field",
     accentColor: "#C85A56",
     shortDescription:
@@ -507,7 +507,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Longevity, Joyful Devotion & Noble Resilience",
     emotions: ["Loyalty", "Friendship", "Gratitude", "Remembrance"],
     featured: false,
-    imageUrl: "/images/flowers/chrysanthemum.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/chrysanthemum,flower?lock=22056",
     imageAlt: "Layered blush-pink chrysanthemum petals catching soft autumn daylight",
     accentColor: "#D69AA6",
     shortDescription:
@@ -589,7 +589,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Radiant Charm, Dazzling Attraction & Enchantment",
     emotions: ["Admiration", "Passion", "True Love", "New Beginnings"],
     featured: false,
-    imageUrl: "/images/flowers/ranunculus.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/ranunculus,flower?lock=16141",
     imageAlt: "Concentric peach-blush ranunculus petals layered into a glowing rosette",
     accentColor: "#E4A48D",
     shortDescription:
@@ -671,7 +671,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Trust, Sweet Innocence & Thoughtful Friendship",
     emotions: ["Loyalty", "Innocence", "Friendship", "Gratitude"],
     featured: false,
-    imageUrl: "/images/flowers/freesia.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/freesia,flower?lock=10829",
     imageAlt: "Violet freesia funnel blossoms lined neatly along an arched stem",
     accentColor: "#9F84BE",
     shortDescription:
@@ -753,7 +753,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Anticipation, Tender Protection & Undying Affection",
     emotions: ["Longing", "Passion", "True Love", "Remembrance"],
     featured: false,
-    imageUrl: "/images/flowers/anemone.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/anemone,flower?lock=10886",
     imageAlt: "Violet anemone blossom with delicate dark indigo center stamens",
     accentColor: "#7E6BA8",
     shortDescription:
@@ -835,7 +835,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Playful Mystery, Inner Strength & Gracious Charm",
     emotions: ["Admiration", "Hope", "Passion", "Friendship"],
     featured: false,
-    imageUrl: "/images/flowers/snapdragon.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/snapdragon,flower?lock=15865",
     imageAlt: "Tall spires of pastel pink snapdragon blossoms blooming in sunlight",
     accentColor: "#DF92A4",
     shortDescription:
@@ -917,7 +917,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Blissful Pleasure, Tender Gratitude & Fond Farewell",
     emotions: ["Gratitude", "Innocence", "Friendship", "Longing"],
     featured: false,
-    imageUrl: "/images/flowers/sweet-pea.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/sweet-pea,flower?lock=13681",
     imageAlt: "Ruffled pink sweet pea blossoms climbing along curling garden tendrils",
     accentColor: "#E097AA",
     shortDescription:
@@ -999,7 +999,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Everlasting Love, Pure Innocence & Quiet Devotion",
     emotions: ["Innocence", "True Love", "New Beginnings", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/babys-breath.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/babys-breath,flower?lock=19319",
     imageAlt: "Airy cloud of tiny snowy-white Gypsophila baby's breath florets",
     accentColor: "#D6D1C8",
     shortDescription:
@@ -1081,7 +1081,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Thoughts of an Absent Friend & Lasting Affection",
     emotions: ["Friendship", "Remembrance", "Loyalty", "Hope"],
     featured: false,
-    imageUrl: "/images/flowers/zinnia.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/zinnia,flower?lock=9418",
     imageAlt: "Vibrant ruby-red zinnia flower blooming brightly in summer sunshine",
     accentColor: "#CD656B",
     shortDescription:
@@ -1163,7 +1163,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Loving Thoughts, Tender Reflection & Heartsease",
     emotions: ["Longing", "Remembrance", "True Love", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/pansy.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/pansy,flower?lock=8211",
     imageAlt: "Velvety purple pansy flower with intricate golden center markings",
     accentColor: "#7F659B",
     shortDescription:
@@ -1245,7 +1245,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Fleeting Ardor, Morning Renewal & Unspoken Devotion",
     emotions: ["True Love", "New Beginnings", "Longing", "Hope"],
     featured: false,
-    imageUrl: "/images/flowers/morning-glory.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/morning-glory,flower?lock=21650",
     imageAlt: "Violet-blue trumpet morning glory vine unfurling against lush heart-shaped leaves",
     accentColor: "#8973B2",
     shortDescription:
@@ -1327,7 +1327,7 @@ export const FLOWERS_PART_2: FlowerSeedRecord[] = [
     primaryMeaning: "Quiet Intrigue, Hidden Depth & Reverent Awe",
     emotions: ["Admiration", "Longing", "Hope", "Peace"],
     featured: false,
-    imageUrl: "/images/flowers/foxglove.jpg",
+    imageUrl: "https://loremflickr.com/3840/2160/foxglove,flower?lock=12543",
     imageAlt: "Tall spire of dusty pink tubular foxglove bells speckled inside",
     accentColor: "#B77593",
     shortDescription:
